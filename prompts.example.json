@@ -1,0 +1,36 @@
+[
+  {
+    "id": "product-video",
+    "title": "Product video concept",
+    "category": "video",
+    "description": "Create a structured short-form product video brief.",
+    "tags": [
+      "video",
+      "marketing",
+      "product"
+    ],
+    "prompt": "Act as a video creative director. Create a 20-second product video concept. Product: [PRODUCT]. Audience: [AUDIENCE]. Platform: [PLATFORM]. Return scene-by-scene visuals, camera direction, on-screen text, voiceover, and a concise generation prompt for each scene. Avoid unsupported product claims."
+  },
+  {
+    "id": "study-plan",
+    "title": "Focused study plan",
+    "category": "education",
+    "description": "Turn a syllabus and available time into a realistic study plan.",
+    "tags": [
+      "study",
+      "planning"
+    ],
+    "prompt": "Create a practical study plan using only this syllabus: [SYLLABUS]. Available time: [TIME]. Exam date: [DATE]. Prioritize high-value topics, include active recall and breaks, and identify what cannot reasonably fit."
+  },
+  {
+    "id": "code-review",
+    "title": "Beginner-friendly code review",
+    "category": "development",
+    "description": "Review code for correctness, clarity, and learning value.",
+    "tags": [
+      "coding",
+      "review"
+    ],
+    "prompt": "Review the following code: [CODE]. Explain important sections, identify bugs and edge cases, suggest minimal improvements, and provide corrected code. Assume the reader is a beginner. Do not invent runtime results."
+  }
+]\n
